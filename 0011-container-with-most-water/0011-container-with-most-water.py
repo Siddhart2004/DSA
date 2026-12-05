@@ -9,8 +9,8 @@ class Solution:
             else:
                 right-=1
             area=max(area,min(height[left],height[right])*(right-left))
-            if area >=max(height[left:right+1])*(right-left):
-                return area
+            
+        return area
         
             
                 
